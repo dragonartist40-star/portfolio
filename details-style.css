@@ -1,0 +1,179 @@
+/* Shared styling for details pages (achievements, projects) */
+body {
+    background-color: #00000a;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    padding: 2rem;
+    margin: 0;
+}
+
+.details-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    background: rgba(15, 15, 30, 0.7);
+    padding: 2rem;
+    border-radius: 15px;
+    border: 1px solid rgba(120, 80, 255, 0.4);
+    box-shadow: 0 0 40px rgba(120, 80, 255, 0.25);
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: #c9b3ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(180, 150, 255, 0.7);
+}
+
+/* Style for each distinct section (achievement or project) */
+.detail-section {
+    margin-bottom: 3rem;
+    padding: 2rem; /* Padding inside the section box */
+    border-bottom: 1px solid rgba(120, 80, 255, 0.2);
+    background-color: rgba(20, 20, 40, 0.3); /* Tint for separation */
+    border-radius: 10px;
+}
+
+.detail-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+/* Icon/Image at the top of the section */
+.detail-icon {
+    display: block;
+    width: 100%;
+    max-width: 800px; /* Smaller size for icons */
+    height: auto;
+    max-height: 500px;
+    margin: 0 auto 1.5rem auto;
+    object-fit: contain; /* Ensure icon isn't distorted */
+    padding: 5px;
+    border-radius: 35px;
+    background-color: rgba(28, 167, 231, 0.05);
+    object-fit: fill;
+}
+
+/* Specific style for larger project images */
+.project-image {
+    max-width: 80%; /* Allow project images to be wider */
+    max-height: 500px; /* Limit height */
+    aspect-ratio: 16 / 9; /* Landscape */
+    object-fit: cover; /* Cover the area */
+    border-radius: 55px;
+    margin-bottom: 1.5rem;
+}
+
+.detail-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.25rem;
+    color: #f0f0f0;
+    text-align: center;
+}
+
+.detail-subtitle { /* For subtitles like dates or org names */
+    font-size: 1rem;
+    color: #c9b3ff;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.details-content h3 {
+    font-size: 1.3rem;
+    color: #e0e0e0;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 1px solid rgba(120, 80, 255, 0.3);
+    padding-bottom: 0.25rem;
+}
+
+.details-content p,
+.details-content ul {
+    color: #d0d0e0;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.details-content ul {
+    padding-left: 20px;
+}
+
+.details-content li {
+    margin-bottom: 0.5rem;
+}
+
+/* Wrapper for Link Buttons */
+.link-buttons-wrapper {
+    text-align: center;
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* Base style for link buttons */
+.link-button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, background-image 0.4s ease, box-shadow 0.3s ease;
+}
+
+/* Specific style for GitHub button */
+.link-button.github {
+    background-image: linear-gradient(45deg, #8A2BE2, #4A00E0);
+}
+
+/* Base Hover for link buttons */
+.link-button:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    color: #ffffff;
+}
+
+/* Specific Hover for GitHub */
+.link-button.github:hover {
+    background-image: linear-gradient(45deg, #4A00E0, #8A2BE2);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    body {
+        padding: 1rem;
+    }
+    .details-container {
+        padding: 1.5rem;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    .detail-section h2 {
+        font-size: 1.5rem;
+    }
+    .project-image {
+        max-height: 200px;
+    }
+}

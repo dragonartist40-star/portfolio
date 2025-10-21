@@ -1,0 +1,207 @@
+/* Basic styling for experience-details.html */
+body {
+    background-color: #00000a; /* Match main site background */
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    padding: 2rem;
+    margin: 0;
+}
+
+.details-container {
+    max-width: 1500px; /* Limit content width for readability */
+    margin: 0 auto; /* Center the container */
+    background: rgba(15, 15, 30, 0.7); /* Slightly transparent background */
+    padding: 2rem;
+    border-radius: 15px;
+    border: 1px solid rgba(120, 80, 255, 0.4);
+    box-shadow: 0 0 40px rgba(120, 80, 255, 0.25);
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: #c9b3ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(180, 150, 255, 0.7);
+}
+
+.experience-detail-section {
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(120, 80, 255, 0.2); /* Separator */
+}
+
+.experience-detail-section:last-child {
+    border-bottom: none; /* Remove border from last section */
+}
+
+.company-logo {
+    display: block;
+    max-width: 150px; /* Adjust size */
+    height: auto;
+    margin: 0 auto 1.5rem auto; /* Center the logo */
+    background: rgba(255, 255, 255, 0.1); /* Optional: Slight background for visibility */
+    padding: 0.5rem;
+    border-radius: 8px;
+}
+
+.experience-detail-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.25rem;
+    color: #f0f0f0;
+    text-align: center;
+}
+
+.company-info {
+    font-size: 1rem;
+    color: #c9b3ff;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.details-content h3 {
+    font-size: 1.3rem;
+    color: #e0e0e0;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 1px solid rgba(120, 80, 255, 0.3);
+    padding-bottom: 0.25rem;
+}
+
+.details-content p,
+.details-content ul {
+    color: #d0d0e0;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.details-content ul {
+    padding-left: 20px;
+}
+
+.details-content li {
+    margin-bottom: 0.5rem;
+}
+
+.experience-detail-section {
+    margin-bottom: 3rem; /* Good spacing between sections */
+    padding-bottom: 3rem; /* Add padding inside */
+    border-bottom: 1px solid rgba(120, 80, 255, 0.2); /* Separator line */
+    background-color: rgba(20, 20, 40, 0.3); /* Optional: Slightly different background tint */
+    padding: 1.5rem; /* Padding inside the section box */
+    border-radius: 10px; /* Optional: Rounded corners for the section box */
+}
+
+.experience-detail-section:last-child {
+    border-bottom: none; /* Remove border from the very last section */
+    margin-bottom: 0; /* Remove extra margin below the last section */
+}
+
+/* Wrapper for Link Buttons */
+.link-buttons-wrapper {
+    text-align: center; /* Center the buttons */
+    margin-top: 2rem;   /* Space above the buttons */
+    display: flex;      /* Use flexbox for side-by-side */
+    justify-content: center; /* Center items in the flex container */
+    gap: 1rem;          /* Space between buttons */
+    flex-wrap: wrap;    /* Allow buttons to wrap on small screens */
+}
+
+/* Base style for BOTH buttons */
+.link-button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, background-image 0.4s ease, box-shadow 0.3s ease;
+}
+
+/* Specific style for GitHub button */
+.link-button.github {
+    background-image: linear-gradient(45deg, #8A2BE2, #4A00E0); /* Blue-Violet to Indigo */
+}
+
+/* Specific style for LinkedIn button */
+.link-button.linkedin {
+    background-image: linear-gradient(45deg, #0A66C2, #004182); /* LinkedIn Blue Gradient */
+}
+
+/* Base Hover for BOTH buttons */
+.link-button:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    color: #ffffff;
+}
+
+/* Specific Hover for GitHub */
+.link-button.github:hover {
+    background-image: linear-gradient(45deg, #4A00E0, #8A2BE2); /* Reverse Gradient */
+}
+
+/* Specific Hover for LinkedIn */
+.link-button.linkedin:hover {
+    background-image: linear-gradient(45deg, #004182, #0A66C2); /* Reverse Gradient */
+}
+.company-logo {
+    display: block; /* Make it a block element to control margins */
+    width: 100%;    /* Span the full width of its container */
+    max-width: 700px; /* Optional: Limit maximum width on larger screens */
+    height: auto;   /* Calculate height automatically */
+    aspect-ratio: 16 / 9; /* Enforce a 16:9 landscape aspect ratio */
+    margin: 0 auto 1.5rem auto; /* Center the image horizontally, add space below */
+    border-radius: 15px; /* Optional: Rounded corners */
+    /* --- ADD THESE LINES --- */
+    border: 2px solid rgba(201, 179, 255, 0.5); /* Subtle purple border (adjust color/opacity) */
+    box-shadow: 0 0 15px rgba(201, 179, 255, 0.3); /* Soft purple glow (adjust size/opacity) */
+    /* --- END OF ADDED LINES --- */
+}
+.company-logo_2 {
+    display: block; /* Make it a block element to control margins */
+    width: 100%;    /* Span the full width of its container */
+    max-width: 800px; /* Optional: Limit maximum width on larger screens */
+    height: 400px;   /* Calculate height automatically */
+    aspect-ratio: 16 / 9; /* Enforce a 16:9 landscape aspect ratio */
+    margin: 0 auto 1.5rem auto; /* Center the image horizontally, add space below */
+    border-radius: 25px ; /* Optional: Rounded corners */
+    /* --- ADD THESE LINES --- */
+    border: 2px solid rgba(201, 179, 255, 0.5); /* Subtle purple border (adjust color/opacity) */
+    box-shadow: 0 0 15px rgba(201, 179, 255, 0.3); /* Soft purple glow (adjust size/opacity) */
+    /* --- END OF ADDED LINES --- */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    body {
+        padding: 1rem;
+    }
+    .details-container {
+        padding: 1.5rem;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    .experience-detail-section h2 {
+        font-size: 1.5rem;
+    }
+}
